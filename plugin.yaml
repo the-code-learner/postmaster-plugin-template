@@ -1,0 +1,12 @@
+# Postmaster Plugin API v1 draft. Do not treat as installable on production v9.
+id: com.example.hello
+name: Hello Postmaster
+version: 0.1.0
+plugin_api: 1
+permissions: []
+mcp_tools:
+  - name: com_example_hello__greet
+    description: Return a simple greeting without accessing any Postmaster data
+webgui:
+  - route: /dashboard/plugins/com.example.hello/home
+    label: Hello
